@@ -53,7 +53,7 @@ app.get('/', (req, res) => {
   });
 });
 
-// READ: Catálogos
+// READ: Catálogos 
 app.get('/api/categorias', (req, res) => {
   res.status(200).json({ exito: true, total: categorias.length, datos: categorias });
 });
